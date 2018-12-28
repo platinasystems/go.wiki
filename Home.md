@@ -2,8 +2,11 @@
 
 Contact: support@platinasystems.com
 
-[Platina Software Update Process](https://github.com/platinasystems/go/blob/master/docs/Platina%20Software%20Update%20Process.md)
+Platina Appliance Head Users Guide:
+[Latest (1.1.1)](https://github.com/platinasystems/go/blob/master/docs/Platina%20Appliance%20Head%20Users%20Guide.md)
 
-[Platina Config Guide](https://github.com/platinasystems/go/blob/master/docs/Platina_Config_Guide_v0.1.md)
+Platina Appliance Head Software Release Notes:
+
+[Latest (1.1.1)](https://github.com/platinasystems/go/blob/master/docs/release-notes.md)
 
 
